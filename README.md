@@ -183,4 +183,4 @@ GitHub Actions ตรวจทีละขั้นและหยุดที�
 
 3. ทำไมต้องเรียก `borrowItem` ให้เสร็จก่อน แล้วค่อย `setItems`
    * ถูกแล้ว borrowItem ตรวจกฎและ throw ถ้าผิด ถ้าคำนวณก่อน บรรทัดที่ throw จะกระโดดเข้า catch ทันที โดย setItems และ saveItems ยังไม่ถูกเรียก state กับ store จึงไม่เพี้ยน
-   * เพิ่มได้อีกนิด: ควรส่งค่าใหม่ตัวเดียวกันให้ทั้ง setItems และ saveItems ด้วย เพื่อให้สองที่ตรงกันแน่นอน และถ้าไปเรียก borrowItem ภายในฟังก์ชันที่ส่งให้ setItems(prev => ...) error จะเกิดระหว่าง render ซึ่ง try/catch ในตัว handler จับไม่ได้
+   * เพิ่มได้อีกนิด: ควรส่งค่าใหม่ตัวเดียวกันให้ทั้ง setItems และ saveItems ด้วย เพื่อให้สองที่ตรงกันแน่นอน และถ้าไปเรียก borrowItem ภายในฟังก์ชันที่ส่งให้ setItems(prev => ...) error จะเกิดระหว่าง render ซึ่ง try/catch ในตัว handler จับไม่ได้.
